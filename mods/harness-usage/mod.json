@@ -1,0 +1,16 @@
+{
+  "place": "bottom",
+  "size": 32,
+  "overlay": {
+    "width": 540,
+    "height": 710
+  },
+  "palette": [
+    {
+      "title": "Harness Usage",
+      "command": "mod.open",
+      "args": { "name": "harness-usage" },
+      "words": "usage quota tokens cost claude codex antigravity cache limits"
+    }
+  ]
+}
